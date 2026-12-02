@@ -80,3 +80,11 @@
                 cvo-greenline
                 cvo-redline
             Release 1.2.9
+
+2026-12-01  Todd Valentic
+            Add LCO place holder config files
+                lco-greenline
+                lco-redline
+                lco-ohline
+            Release 1.2.10
+
