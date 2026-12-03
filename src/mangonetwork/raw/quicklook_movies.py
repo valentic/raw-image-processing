@@ -78,8 +78,8 @@ class QuickLook:
         wavelength = {
             "": "Unknown", 
             "Green Line": "557.7 nm", 
-            "Red Line": "630.0 nm"
-            "OH Line": "730.0 \u00B1 10 nm"
+            "Red Line": "630.0 nm",
+            u"OH Line": "730.0 \u00B1 10 nm"
         }
 
         image = h5py.File(filename, "r")["image"]
