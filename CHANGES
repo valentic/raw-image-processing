@@ -88,3 +88,6 @@
                 lco-ohline
             Release 1.2.10
 
+2026-12-03  Todd Valentic
+            Add missing section (CALIBRATION_PARAMS) in place hodler config files
+            Release 1.2.11
